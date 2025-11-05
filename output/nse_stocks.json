@@ -1,0 +1,512 @@
+[
+  {
+    "name": "NIFTY 50",
+    "price": "25,744.75",
+    "change": "25,787.40"
+  },
+  {
+    "name": "N/A",
+    "price": "5.32",
+    "change": "N/A"
+  },
+  {
+    "name": "TITAN",
+    "price": "3,724.50",
+    "change": "3,827.00"
+  },
+  {
+    "name": "N/A",
+    "price": "15.78",
+    "change": "N/A"
+  },
+  {
+    "name": "BHARTIARTL",
+    "price": "2,107.00",
+    "change": "2,135.60"
+  },
+  {
+    "name": "N/A",
+    "price": "30.74",
+    "change": "N/A"
+  },
+  {
+    "name": "BAJFINANCE",
+    "price": "1,040.00",
+    "change": "1,060.40"
+  },
+  {
+    "name": "N/A",
+    "price": "-84.73",
+    "change": "N/A"
+  },
+  {
+    "name": "M&M",
+    "price": "3,548.60",
+    "change": "3,632.80"
+  },
+  {
+    "name": "N/A",
+    "price": "27.10",
+    "change": "N/A"
+  },
+  {
+    "name": "HDFCLIFE",
+    "price": "736.00",
+    "change": "748.65"
+  },
+  {
+    "name": "N/A",
+    "price": "2.59",
+    "change": "N/A"
+  },
+  {
+    "name": "SBIN",
+    "price": "951.00",
+    "change": "959.30"
+  },
+  {
+    "name": "N/A",
+    "price": "16.61",
+    "change": "N/A"
+  },
+  {
+    "name": "DRREDDY",
+    "price": "1,198.00",
+    "change": "1,204.30"
+  },
+  {
+    "name": "N/A",
+    "price": "-4.73",
+    "change": "N/A"
+  },
+  {
+    "name": "SBILIFE",
+    "price": "1,959.10",
+    "change": "1,997.30"
+  },
+  {
+    "name": "N/A",
+    "price": "21.04",
+    "change": "N/A"
+  },
+  {
+    "name": "NESTLEIND",
+    "price": "1,266.00",
+    "change": "1,269.00"
+  },
+  {
+    "name": "N/A",
+    "price": "-44.57",
+    "change": "N/A"
+  },
+  {
+    "name": "SHRIRAMFIN",
+    "price": "792.45",
+    "change": "814.15"
+  },
+  {
+    "name": "N/A",
+    "price": "-74.72",
+    "change": "N/A"
+  },
+  {
+    "name": "COALINDIA",
+    "price": "380.00",
+    "change": "382.00"
+  },
+  {
+    "name": "N/A",
+    "price": "-16.87",
+    "change": "N/A"
+  },
+  {
+    "name": "ADANIPORTS",
+    "price": "1,449.60",
+    "change": "1,466.30"
+  },
+  {
+    "name": "N/A",
+    "price": "3.59",
+    "change": "N/A"
+  },
+  {
+    "name": "SUNPHARMA",
+    "price": "1,707.00",
+    "change": "1,711.20"
+  },
+  {
+    "name": "N/A",
+    "price": "-9.06",
+    "change": "N/A"
+  },
+  {
+    "name": "BAJAJFINSV",
+    "price": "2,087.00",
+    "change": "2,098.80"
+  },
+  {
+    "name": "N/A",
+    "price": "18.15",
+    "change": "N/A"
+  },
+  {
+    "name": "APOLLOHOSP",
+    "price": "7,824.50",
+    "change": "7,883.50"
+  },
+  {
+    "name": "N/A",
+    "price": "11.07",
+    "change": "N/A"
+  },
+  {
+    "name": "MAXHEALTH",
+    "price": "1,149.10",
+    "change": "1,154.20"
+  },
+  {
+    "name": "N/A",
+    "price": "12.99",
+    "change": "N/A"
+  },
+  {
+    "name": "CIPLA",
+    "price": "1,511.50",
+    "change": "1,524.00"
+  },
+  {
+    "name": "N/A",
+    "price": "-3.61",
+    "change": "N/A"
+  },
+  {
+    "name": "AXISBANK",
+    "price": "1,230.10",
+    "change": "1,235.90"
+  },
+  {
+    "name": "N/A",
+    "price": "4.88",
+    "change": "N/A"
+  },
+  {
+    "name": "HINDUNILVR",
+    "price": "2,460.00",
+    "change": "2,463.30"
+  },
+  {
+    "name": "N/A",
+    "price": "-3.62",
+    "change": "N/A"
+  },
+  {
+    "name": "HDFCBANK",
+    "price": "987.00",
+    "change": "997.00"
+  },
+  {
+    "name": "N/A",
+    "price": "-43.29",
+    "change": "N/A"
+  },
+  {
+    "name": "ICICIBANK",
+    "price": "1,342.60",
+    "change": "1,349.80"
+  },
+  {
+    "name": "N/A",
+    "price": "3.49",
+    "change": "N/A"
+  },
+  {
+    "name": "GRASIM",
+    "price": "2,908.90",
+    "change": "2,909.90"
+  },
+  {
+    "name": "N/A",
+    "price": "6.78",
+    "change": "N/A"
+  },
+  {
+    "name": "ASIANPAINT",
+    "price": "2,510.00",
+    "change": "2,521.00"
+  },
+  {
+    "name": "N/A",
+    "price": "-15.41",
+    "change": "N/A"
+  },
+  {
+    "name": "TECHM",
+    "price": "1,419.90",
+    "change": "1,425.30"
+  },
+  {
+    "name": "N/A",
+    "price": "-12.13",
+    "change": "N/A"
+  },
+  {
+    "name": "KOTAKBANK",
+    "price": "2,116.70",
+    "change": "2,121.10"
+  },
+  {
+    "name": "N/A",
+    "price": "20.19",
+    "change": "N/A"
+  },
+  {
+    "name": "WIPRO",
+    "price": "240.50",
+    "change": "240.84"
+  },
+  {
+    "name": "N/A",
+    "price": "-56.85",
+    "change": "N/A"
+  },
+  {
+    "name": "RELIANCE",
+    "price": "1,483.90",
+    "change": "1,492.80"
+  },
+  {
+    "name": "N/A",
+    "price": "10.04",
+    "change": "N/A"
+  },
+  {
+    "name": "TCS",
+    "price": "3,019.60",
+    "change": "3,029.30"
+  },
+  {
+    "name": "N/A",
+    "price": "-24.95",
+    "change": "N/A"
+  },
+  {
+    "name": "TRENT",
+    "price": "4,720.00",
+    "change": "4,724.90"
+  },
+  {
+    "name": "N/A",
+    "price": "-34.81",
+    "change": "N/A"
+  },
+  {
+    "name": "INDIGO",
+    "price": "5,696.00",
+    "change": "5,699.50"
+  },
+  {
+    "name": "N/A",
+    "price": "38.52",
+    "change": "N/A"
+  },
+  {
+    "name": "ULTRACEMCO",
+    "price": "11,960.00",
+    "change": "11,960.00"
+  },
+  {
+    "name": "N/A",
+    "price": "6.04",
+    "change": "N/A"
+  },
+  {
+    "name": "INFY",
+    "price": "1,479.70",
+    "change": "1,481.90"
+  },
+  {
+    "name": "N/A",
+    "price": "-16.64",
+    "change": "N/A"
+  },
+  {
+    "name": "JSWSTEEL",
+    "price": "1,202.60",
+    "change": "1,202.60"
+  },
+  {
+    "name": "N/A",
+    "price": "22.01",
+    "change": "N/A"
+  },
+  {
+    "name": "HCLTECH",
+    "price": "1,536.40",
+    "change": "1,541.90"
+  },
+  {
+    "name": "N/A",
+    "price": "-12.99",
+    "change": "N/A"
+  },
+  {
+    "name": "ITC",
+    "price": "414.00",
+    "change": "414.50"
+  },
+  {
+    "name": "N/A",
+    "price": "-16.60",
+    "change": "N/A"
+  },
+  {
+    "name": "LT",
+    "price": "3,985.00",
+    "change": "3,990.00"
+  },
+  {
+    "name": "N/A",
+    "price": "8.22",
+    "change": "N/A"
+  },
+  {
+    "name": "NTPC",
+    "price": "335.40",
+    "change": "336.00"
+  },
+  {
+    "name": "N/A",
+    "price": "-19.63",
+    "change": "N/A"
+  },
+  {
+    "name": "EICHERMOT",
+    "price": "7,050.00",
+    "change": "7,060.00"
+  },
+  {
+    "name": "N/A",
+    "price": "39.90",
+    "change": "N/A"
+  },
+  {
+    "name": "JIOFIN",
+    "price": "306.00",
+    "change": "306.95"
+  },
+  {
+    "name": "N/A",
+    "price": "-7.45",
+    "change": "N/A"
+  },
+  {
+    "name": "BEL",
+    "price": "420.00",
+    "change": "422.40"
+  },
+  {
+    "name": "N/A",
+    "price": "43.82",
+    "change": "N/A"
+  },
+  {
+    "name": "TATACONSUM",
+    "price": "1,199.80",
+    "change": "1,199.80"
+  },
+  {
+    "name": "N/A",
+    "price": "17.45",
+    "change": "N/A"
+  },
+  {
+    "name": "TATASTEEL",
+    "price": "183.00",
+    "change": "183.09"
+  },
+  {
+    "name": "N/A",
+    "price": "19.73",
+    "change": "N/A"
+  },
+  {
+    "name": "MARUTI",
+    "price": "15,607.00",
+    "change": "15,633.00"
+  },
+  {
+    "name": "N/A",
+    "price": "38.38",
+    "change": "N/A"
+  },
+  {
+    "name": "ONGC",
+    "price": "256.10",
+    "change": "257.50"
+  },
+  {
+    "name": "N/A",
+    "price": "-7.14",
+    "change": "N/A"
+  },
+  {
+    "name": "BAJAJ-AUTO",
+    "price": "8,920.00",
+    "change": "8,920.00"
+  },
+  {
+    "name": "N/A",
+    "price": "-11.39",
+    "change": "N/A"
+  },
+  {
+    "name": "HINDALCO",
+    "price": "841.55",
+    "change": "847.00"
+  },
+  {
+    "name": "N/A",
+    "price": "20.34",
+    "change": "N/A"
+  },
+  {
+    "name": "TMPV",
+    "price": "417.40",
+    "change": "417.50"
+  },
+  {
+    "name": "N/A",
+    "price": "-",
+    "change": "N/A"
+  },
+  {
+    "name": "ADANIENT",
+    "price": "2,479.80",
+    "change": "2,488.90"
+  },
+  {
+    "name": "N/A",
+    "price": "-17.96",
+    "change": "N/A"
+  },
+  {
+    "name": "ETERNAL",
+    "price": "321.05",
+    "change": "321.95"
+  },
+  {
+    "name": "N/A",
+    "price": "-",
+    "change": "N/A"
+  },
+  {
+    "name": "POWERGRID",
+    "price": "284.50",
+    "change": "284.95"
+  },
+  {
+    "name": "N/A",
+    "price": "-13.35",
+    "change": "N/A"
+  }
+]
